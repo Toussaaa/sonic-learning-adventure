@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Learning Adventure",
+  "description": "A high-energy, educational adventure game featuring Sonic, Tails, and Knuckles. Play interactive mini-games like Color Run, Word Workshop, and Number Quest!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
